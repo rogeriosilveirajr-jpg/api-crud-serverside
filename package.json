@@ -1,0 +1,17 @@
+{
+  "name": "apicrud",
+  "version": "1.0.0",
+  "description": "API CRUD com Node.js, Express e MySQL (mysql2) - Aula 9 Programação Server-Side",
+  "main": "servidor.js",
+  "type": "module",
+  "scripts": {
+    "start": "node servidor.js",
+    "dev": "node --watch servidor.js"
+  },
+  "keywords": ["api", "crud", "express", "mysql2"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}

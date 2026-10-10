@@ -1,0 +1,31 @@
+### Testes da API (extensão REST Client ou Thunder Client do VS Code,
+### ou copie para o Postman/Insomnia)
+
+### Listar todos os alunos
+GET http://localhost:3000/alunos
+
+### Buscar aluno pela matrícula
+GET http://localhost:3000/alunos/1
+
+### Inserir aluno
+POST http://localhost:3000/alunos
+Content-Type: application/json
+
+{
+  "nome": "Fernando Alves",
+  "curso": "Ciência da Computação",
+  "email": "fernando@email.com"
+}
+
+### Atualizar aluno
+PUT http://localhost:3000/alunos/1
+Content-Type: application/json
+
+{
+  "nome": "Ana Souza Pereira",
+  "curso": "Engenharia de Software",
+  "email": "ana.souza@email.com"
+}
+
+### Excluir aluno
+DELETE http://localhost:3000/alunos/5
