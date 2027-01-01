@@ -21,7 +21,7 @@ INSERT INTO aluno (nome, curso, email) VALUES
   ('Elisa Rocha',    'Análise e Desenvolvimento de Sistemas', 'elisa@email.com');
 
 -- Usuário próprio da aplicação (no Linux o root do MySQL/MariaDB só entra com sudo).
--- É este usuário que o config/db.js usa para conectar.
-CREATE USER IF NOT EXISTS 'apicrud'@'localhost' IDENTIFIED BY 'apicrud123';
+-- Troque a senha abaixo antes de executar e use a mesma no arquivo .env.
+CREATE USER IF NOT EXISTS 'apicrud'@'localhost' IDENTIFIED BY 'troque_esta_senha';
 GRANT ALL PRIVILEGES ON universidade.* TO 'apicrud'@'localhost';
 FLUSH PRIVILEGES;

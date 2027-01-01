@@ -2,10 +2,9 @@
 // Módulo de configuração: conexão assíncrona (async/await) com o banco MySQL/MariaDB.
 // Baseado no exemplo da aula "Assincronismo em Nodejs (Async/Await)".
 import mysql2 from 'mysql2/promise'
+import { lerConfigBanco } from './configBanco.js'
 
-// Ajuste aqui se o seu usuário/senha/banco forem diferentes.
-// Formato: mysql://usuario:senha@servidor:porta/banco
-const URL_BANCO = 'mysql://apicrud:apicrud123@localhost:3306/universidade'
+const CONFIG_BANCO = lerConfigBanco(process.env)
 
 async function connect() {
   // Reaproveita a conexão global se ela ainda estiver aberta
@@ -13,7 +12,7 @@ async function connect() {
     return global.connection
 
   try {
-    const connection = await mysql2.createConnection(URL_BANCO)
+    const connection = await mysql2.createConnection(CONFIG_BANCO)
     console.log('Conectado ao SGBD MySQL')
     global.connection = connection
     return connection

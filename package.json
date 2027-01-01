@@ -5,13 +5,22 @@
   "main": "servidor.js",
   "type": "module",
   "scripts": {
-    "start": "node servidor.js",
-    "dev": "node --watch servidor.js"
+    "start": "node --env-file=.env servidor.js",
+    "dev": "node --env-file=.env --watch servidor.js",
+    "test": "node --test tests/*.test.js"
   },
-  "keywords": ["api", "crud", "express", "mysql2"],
+  "keywords": [
+    "api",
+    "crud",
+    "express",
+    "mysql2"
+  ],
   "license": "ISC",
   "dependencies": {
     "express": "^4.21.2",
     "mysql2": "^3.11.5"
+  },
+  "engines": {
+    "node": ">=20.6"
   }
 }
